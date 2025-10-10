@@ -1,1 +1,63 @@
 /*  your css code here. If applicable */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.panel {
+  background-size: cover;
+  background-position: center;
+  transition: flex 0.7s ease-in;
+  flex: 0.5;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 25px;
+  margin: 10px;
+  overflow: hidden;
+}
+
+/* .panel h3.img-text {
+  color: white;
+  font-size: 24px;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in
+	align-self: flex-start;
+  text-align: left;	
+} */
+.panel h3.img-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-size: 24px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+  text-align: left;
+}
+
+
+.panel.active {
+  flex: 5;
+}
+
+.panel.active h3.img-text {
+  opacity: 1;
+}
